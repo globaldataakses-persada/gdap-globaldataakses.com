@@ -1,0 +1,1 @@
+# gdap-globaldataakses.com
